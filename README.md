@@ -39,14 +39,5 @@ A comprehensive Employee Management System built with the MERN stack (MongoDB, E
 - Mailtrap account (for email notifications)
 - Git
 
-### Setup Instructions
-
-1. **Clone the Repository**:
-   ```bash
-   git https://github.com/MahmoudElhefnawyy/Freelancer-Project-Training
-   cd server
    ```
-### 🙏 Acknowledgments
-**Special thanks to all contributors and open-source libraries used in this project**
 
-**Inspired by modern HR management systems and built for learning and scalability**
